@@ -4,7 +4,7 @@
 <header class="top{% if headerTint == 'paper' %} tint-paper{% endif %}{% if headerStatic %} is-static{% endif %}"><div class="wrap">
 <a class="brand" href="/" aria-label="isat alumni, accueil"><span>ISAT</span><span>ALUMNI</span></a>
 <nav class="nav" aria-label="Pages">
-{%- for p in nav %}{% if not p.lang %}<a href="{{ p.url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.label }}</a>{% endif %}{% endfor %}
+{%- for p in nav %}{% if not p.lang and p.url != site.rejoindre %}<a href="{{ p.url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.label }}</a>{% endif %}{% endfor %}
 </nav>
 <a class="join" href="{{ site.rejoindre }}">{% if lang == "en" %}Join the network{% else %}Rejoindre le réseau{% endif %}</a>
 <details class="menu"><summary>Menu</summary><div class="sheet">

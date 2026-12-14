@@ -1,0 +1,39 @@
+---
+layout: base.njk
+title: Contact · isat alumni
+description: "Écrire à l'association des ingénieurs de l'ISAT : une adresse par demande."
+---
+{%- set hero = {
+  eyebrow: "Contact", place: "l'association",
+  title: "Écrire à l'association.",
+  lead: "Une adresse par demande : la bonne personne vous répond.",
+  fig: "Fig. 09"
+} -%}
+{% include "components/hero.njk" %}
+
+<section class="sec" id="adresses"><div class="wrap">
+{%- set sh = {n: "01 / 01", eyebrow: "Adresses", title: "Une adresse par demande.", lead: "Copiez l'adresse dans votre messagerie."} %}
+{% include "components/section-head.njk" %}
+<div class="grid-2">
+<div class="card stack">
+<div class="eyebrow"><b>●</b> L'association, l'annuaire</div>
+<p class="m0">Une question, figurer dans l'annuaire, modifier ou retirer sa fiche.</p>
+{%- set addr = {email: "contact@alumni-isat.fr", id: "copy-contact"} %}
+{% include "components/copy-address.njk" %}
+</div>
+<div class="card stack">
+<div class="eyebrow"><b>●</b> Offres d'emploi et de stage</div>
+<p class="m0">Pour les recruteurs : l'association relaie l'offre aux anciens. <a href="/emploi/">La page Emploi</a>.</p>
+{%- set addr = {email: "emploi@alumni-isat.fr", id: "copy-emploi"} %}
+{% include "components/copy-address.njk" %}
+</div>
+<div class="card stack">
+<div class="eyebrow"><b>●</b> Adresse postale</div>
+<p class="m0">Association des ingénieurs de l'ISAT<br><span class="tbd">adresse à compléter</span></p>
+</div>
+<div class="card stack">
+<div class="eyebrow"><b>●</b> Autres demandes</div>
+<p class="m0">Partenariats, presse, école : <span class="tbd">adresses à compléter</span>.</p>
+</div>
+</div>
+</div></section>

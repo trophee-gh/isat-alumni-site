@@ -1,9 +1,8 @@
 // Outbound links. A value starting with "TBD" renders as "bientôt disponible", never as a link.
 export default {
   nom: "Association des ingénieurs de l'ISAT",
-  // Where "Rejoindre" points (header button F1, floating bar F2). The Rejoindre page (F11) is not built yet: until it
-  // is, the home's Rejoindre section. When F11 lands, this one line moves to the page.
-  rejoindre: "/#rejoindre",
+  // Where "Rejoindre" points (header button, floating bar).
+  rejoindre: "/rejoindre/",
   // Sections with no data yet are hidden, not shown as "à venir" (F5). One switch per section: set it to true when
   // the section has its content and it comes back (its hero hub link and the section numbers follow).
   show: {
