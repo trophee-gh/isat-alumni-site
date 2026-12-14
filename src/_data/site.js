@@ -1,6 +1,8 @@
 // Outbound links. A value starting with "TBD" renders as "bientôt disponible", never as a link.
 export default {
   nom: "Association des ingénieurs de l'ISAT",
+  // true: only the holding page is built, at /; every other address leads to it. false: the full site.
+  holding: true,
   // Where "Rejoindre" points (header button, floating bar).
   rejoindre: "/rejoindre/",
   // Sections with no data yet are hidden, not shown as "à venir" (F5). One switch per section: set it to true when
