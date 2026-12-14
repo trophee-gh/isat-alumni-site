@@ -14,8 +14,7 @@ export default {
     actualites: false, // Accueil: the newsletter's articles, for the news block (F12) when it is built
   },
   liens: {
-    // Candidate from the current site, legacy URL format, unverified: http://www.linkedin.com/grps/isat-alumni-group-2598
-    linkedin: "TBD: page LinkedIn de l'association",
+    linkedin: "https://www.linkedin.com/company/ingenieurs-isat/",
     helloasso: "TBD: page HelloAsso de l'association",
     brevo: "TBD: formulaire d'inscription Brevo",
     emploi: "mailto:emploi@alumni-isat.fr",
