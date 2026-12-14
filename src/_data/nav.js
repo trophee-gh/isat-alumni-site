@@ -5,5 +5,6 @@ export default [
   { url: "/ingenieurs/", label: "Les ingénieurs ISAT" },
   { url: "/annuaire/", label: "Annuaire" },
   { url: "/emploi/", label: "Emploi" },
+  { url: "/rejoindre/", label: "Rejoindre" },
   { url: "/en/", label: "English", lang: "en" },
 ];

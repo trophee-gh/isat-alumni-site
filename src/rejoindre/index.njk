@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Rejoindre · isat alumni
+description: "Rejoindre le réseau des ingénieurs ISAT : qui peut adhérer, suivre l'association, adhérer et pourquoi."
+---
+{%- set hero = {
+  eyebrow: "Rejoindre", place: "le réseau",
+  title: "Rejoignez le réseau des ingénieurs ISAT.",
+  lead: "Suivre l'association, recevoir ses nouvelles et les offres, adhérer : tout part d'ici.",
+  hub: [{href: "#qui", label: "Qui peut adhérer"}, {href: "#suivre", label: "Suivre et adhérer"}, {href: "#pourquoi", label: "Pourquoi adhérer"}],
+  fig: "Fig. 07"
+} -%}
+{% include "components/hero.njk" %}
+
+<section class="sec" id="qui"><div class="wrap">
+{%- set sh = {n: "01 / 03", eyebrow: "Qui peut adhérer", title: "Les diplômés de l'ISAT.", lead: "Tout le monde peut suivre l'association ; l'adhésion est réservée aux ingénieurs diplômés."} %}
+{% include "components/section-head.njk" %}
+<div class="grid-2">
+<div class="card stack"><div class="eyebrow"><b>●</b> Membre actif</div><h3>Ingénieur diplômé de l'ISAT</h3><ul class="ticks"><li>Réservé aux titulaires du diplôme d'ingénieur de l'ISAT.</li><li>Un élargissement est à l'étude.</li></ul></div>
+<div class="card stack"><div class="eyebrow"><b>●</b> Suivre</div><h3>Tout le monde</h3><ul class="ticks"><li>Les nouvelles de l'association et de l'école, sur LinkedIn.</li><li>Les actualités et les offres reçues, par courriel : inscription <span class="tbd">à venir</span>.</li></ul></div>
+</div>
+</div></section>
+
+<section class="sec" id="suivre"><div class="wrap">
+{%- set sh = {n: "02 / 03", eyebrow: "Suivre et adhérer", title: "Deux liens, rien d'intégré.", lead: "Le quotidien de l'association vit sur LinkedIn ; l'adhésion passe par HelloAsso. Cotisation de 10 à 55 €, une adhésion symbolique à 5 € proposée."} %}
+{% include "components/section-head.njk" %}
+{% include "components/outbound.njk" %}
+</div></section>
+
+<section class="sec" id="pourquoi"><div class="wrap">
+{%- set sh = {n: "03 / 03", eyebrow: "Pourquoi adhérer", title: "Ce que la cotisation apporte.", lead: "L'adhésion finance les rencontres, l'annuaire et le site."} %}
+{% include "components/section-head.njk" %}
+<div class="card stack"><div class="eyebrow"><b>●</b> Pour l'adhérent</div><ul class="ticks"><li>Ce que l'adhésion apporte à chacun : <span class="tbd">à compléter par l'association</span>.</li></ul></div>
+</div></section>

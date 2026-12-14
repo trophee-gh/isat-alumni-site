@@ -55,9 +55,9 @@ description: "L'association des ingénieurs de l'ISAT : chiffres, carte, ingéni
 </div></section>
 
 <section class="sec" id="rejoindre"><div class="wrap">
-{%- set sh = {n: "rejoindre" | secNum(secs), eyebrow: "Rejoindre", title: "Suivre, adhérer, recruter.", lead: "Le quotidien de l'association vit sur LinkedIn ; l'adhésion passe par HelloAsso. Deux liens sortants, rien d'intégré."} %}
+{%- set sh = {n: "rejoindre" | secNum(secs), eyebrow: "Rejoindre", title: "Suivre, adhérer, recruter.", lead: "Qui peut adhérer, comment suivre l'association et ce que la cotisation apporte : tout est sur la page Rejoindre."} %}
 {% include "components/section-head.njk" %}
-{% include "components/outbound.njk" %}
+<p><a class="btn" href="/rejoindre/">Rejoindre le réseau {% include "icons/arrow.njk" %}</a></p>
 <div style="margin-top:16px">
 {%- set cta = {eyebrow: "Recruteurs", title: "Une offre pour un ingénieur ISAT ?", lead: "707 anciens ont demandé à recevoir les offres. L'association les relaie.", href: "/emploi/", label: "Proposer une offre"} %}
 {% include "components/cta-band.njk" %}
