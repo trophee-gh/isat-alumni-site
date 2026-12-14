@@ -5,5 +5,5 @@
 <ul>{% for p in nav %}{% if loop.index <= 3 %}<li><a href="{{ p.url }}">{{ p.label }}</a></li>{% endif %}{% endfor %}</ul>
 <ul>{% for p in nav %}{% if loop.index > 3 %}<li><a href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.label }}</a></li>{% endif %}{% endfor %}<li><a href="/contact/">Contact</a></li><li><a href="https://isat.fr/" target="_blank" rel="noopener">isat.fr {% include "icons/arrow.njk" %}</a></li></ul>
 </div>
-<p class="small">Contenus provisoires (lorem ipsum, TBD) · aucune donnée personnelle · <a href="/components/">Composants</a></p>
+<p class="small">Contenus provisoires (lorem ipsum, TBD) · aucune donnée personnelle · <a href="/mentions-legales/">Mentions légales</a> · <a href="/components/">Composants</a></p>
 </div></footer>
