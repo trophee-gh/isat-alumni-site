@@ -6,5 +6,6 @@ export default [
   { url: "/annuaire/", label: "Annuaire" },
   { url: "/emploi/", label: "Emploi" },
   { url: "/rejoindre/", label: "Rejoindre" },
+  { url: "/faq/", label: "FAQ" },
   { url: "/en/", label: "English", lang: "en" },
 ];

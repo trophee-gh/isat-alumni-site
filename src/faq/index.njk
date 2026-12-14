@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: FAQ · isat alumni
+description: "Questions fréquentes sur l'association des ingénieurs de l'ISAT."
+---
+{%- set hero = {
+  eyebrow: "FAQ", place: "questions fréquentes",
+  title: "Questions, réponses.",
+  lead: "Adhérer, figurer dans l'annuaire, proposer une offre : les questions qu'on pose le plus souvent à l'association.",
+  fig: "Fig. 08"
+} -%}
+{% include "components/hero.njk" %}
+
+<section class="sec" id="questions"><div class="wrap">
+{%- set sh = {n: "01 / 01", eyebrow: "Questions fréquentes", title: "Les réponses de l'association.", lead: "Réponses provisoires, à compléter par l'association."} %}
+{% include "components/section-head.njk" %}
+{%- set faq = copy.faq %}
+{% include "components/faq.njk" %}
+<p style="margin-top:18px"><a class="btn" href="/contact/">Une autre question ? Écrire à l'association {% include "icons/arrow.njk" %}</a></p>
+</div></section>

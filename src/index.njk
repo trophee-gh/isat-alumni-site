@@ -48,10 +48,9 @@ description: "L'association des ingénieurs de l'ISAT : chiffres, carte, ingéni
 </div></section>
 
 <section class="sec" id="faq"><div class="wrap">
-{%- set sh = {n: "faq" | secNum(secs), eyebrow: "Questions fréquentes", title: "Questions, réponses.", lead: "Questions et réponses provisoires : ce tour règle la forme de l'accordéon."} %}
+{%- set sh = {n: "faq" | secNum(secs), eyebrow: "Questions fréquentes", title: "Questions, réponses.", lead: "Adhérer, figurer dans l'annuaire, proposer une offre : les réponses sont sur la page FAQ."} %}
 {% include "components/section-head.njk" %}
-{%- set faq = copy.faq %}
-{% include "components/faq.njk" %}
+<p><a class="btn" href="/faq/">Lire la FAQ {% include "icons/arrow.njk" %}</a></p>
 </div></section>
 
 <section class="sec" id="rejoindre"><div class="wrap">
