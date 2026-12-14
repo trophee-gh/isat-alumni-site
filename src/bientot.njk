@@ -1,0 +1,38 @@
+---
+permalink: /index.html
+eleventyExcludeFromCollections: true
+---
+{#- The holding page: the only page built while site.holding is true. -#}
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.nom }} · nouveau site en construction</title>
+<meta name="description" content="Le nouveau site du réseau des ingénieurs ISAT est en construction. Écrivez à l'association ou suivez-la sur LinkedIn.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top is-static"><div class="wrap"><span class="brand" aria-label="isat alumni"><span>ISAT</span><span>ALUMNI</span></span></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-card frame">
+<div class="eyebrow"><b>{{ site.nom }}</b> · Nevers</div>
+<h1>Notre nouveau site arrive.</h1>
+<p class="lead">Le site du réseau des ingénieurs ISAT est en construction. Revenez bientôt : l'annuaire, les offres et l'adhésion y seront.</p>
+<div class="grid-2 hold-cards">
+<div class="card stack"><div class="eyebrow"><b>●</b> Une question</div><p class="m0">Écrivez à l'association.</p>
+{%- set addr = {email: site.liens.contact | replace("mailto:", ""), id: "copy-contact"} %}
+{% include "components/copy-address.njk" %}
+</div>
+<div class="card stack"><div class="eyebrow"><b>●</b> Suivre le réseau</div><p class="m0">Les nouvelles de l'association, au jour le jour.</p>
+{%- if site.liens.linkedin.startsWith("TBD") %}<p class="m0"><span class="tbd">LinkedIn · bientôt disponible</span></p>
+{%- else %}<p class="m0"><a class="btn" href="{{ site.liens.linkedin }}" target="_blank" rel="noopener">Suivre sur LinkedIn</a></p>{% endif %}
+</div>
+</div>
+<div class="titleblock" aria-hidden="true"><span>isat alumni</span><b>Fig. 00</b><span>Nevers</span><span>En construction</span></div>
+</div></div></section>
+</main>
+<script src="/assets/site.js"></script>
+</body>
+</html>

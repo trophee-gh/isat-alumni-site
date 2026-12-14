@@ -106,7 +106,8 @@ html.scroll-down .top:not(.is-static){transform:translateY(-101%)}
 .titleblock{position:absolute;right:0;bottom:0;border-left:1px solid var(--line);border-top:1px solid var(--line);font:500 11px/1.5 var(--mono);color:var(--muted);padding:8px 14px;background:var(--surface);text-transform:uppercase;letter-spacing:.06em;display:grid;grid-template-columns:auto auto;gap:0 14px}
 .titleblock b{color:var(--ink);font-weight:600}
 .hero-card:has(.titleblock) .hub{margin-bottom:40px}
-@media (max-width:760px){.titleblock{position:static;border:0;border-top:1px solid var(--line);margin:24px calc(-1*clamp(24px,5vw,64px)) calc(-1*clamp(24px,5vw,64px));padding:10px clamp(24px,5vw,64px)}.hero-card:has(.titleblock) .hub{margin-bottom:0}}
+.hold-cards{margin-top:28px;margin-bottom:72px}
+@media (max-width:760px){.titleblock{position:static;border:0;border-top:1px solid var(--line);margin:24px calc(-1*clamp(24px,5vw,64px)) calc(-1*clamp(24px,5vw,64px));padding:10px clamp(24px,5vw,64px)}.hero-card:has(.titleblock) .hub{margin-bottom:0}.hold-cards{margin-bottom:0}}
 
 /* ---------- sections, ornaments where the framing lines cross ---------- */
 .sec{padding:clamp(48px,8vw,104px) 0;border-top:1px solid var(--line);position:relative;

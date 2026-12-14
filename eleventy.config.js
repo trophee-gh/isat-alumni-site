@@ -1,4 +1,12 @@
+import site from "./src/_data/site.js";
+
 export default function (eleventyConfig) {
+  if (site.holding) {
+    for (const p of ["src/index.njk", "src/*/**/*.njk"]) eleventyConfig.ignores.add(p);
+    eleventyConfig.addPassthroughCopy({ "src/_redirects-holding": "_redirects" });
+  } else {
+    eleventyConfig.ignores.add("src/bientot.njk");
+  }
   // ANNUAIRE_FIXTURE swaps in an uncommitted test file (kept under data/, which is ignored).
   const annuaire = process.env.ANNUAIRE_FIXTURE || "src/annuaire/annuaire.json";
   eleventyConfig.addPassthroughCopy({ [annuaire]: "annuaire/annuaire.json" });
