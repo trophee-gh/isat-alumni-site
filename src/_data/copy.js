@@ -22,6 +22,14 @@ export default {
     { cls: "b2 inv", label: "À l'étranger", figure: "≈15", small: "%" },
     { cls: "b2", label: "Pays hors France", figure: "36", text: "En tête : Allemagne, Belgique, Royaume-Uni, Suisse, Espagne, États-Unis, Canada." },
   ],
+  // The newsletter's articles, newest first: { date (ISO), tag, title, text, url }. Empty: the block stays hidden.
+  actualites: [],
+  // The gallery's sample articles (/components/ only).
+  actualitesExemple: [
+    { date: "2027-01-15", tag: "Lettre n° 1", title: "Titre d'un article de la lettre", text: "Une phrase de résumé, deux lignes au plus.", url: "https://example.org/" },
+    { date: "2026-12-10", tag: "Événement", title: "Un deuxième article, au titre un peu plus long que le premier", text: "Une phrase de résumé.", url: "https://example.org/" },
+    { date: "2026-11-02", tag: "Réseau", title: "Un troisième article", text: "Une phrase de résumé, deux lignes au plus.", url: "https://example.org/" },
+  ],
   missions: [
     { cls: "b3", label: "01", title: "Rencontrer les étudiants", text: "Au moins une rencontre par an avec les 4e et 5e années." },
     { cls: "b3", label: "02", title: "Fournir des intervenants", text: "Des anciens pour les conférences organisées par les enseignants." },

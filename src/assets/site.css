@@ -161,6 +161,11 @@ html.scroll-down .top:not(.is-static){transform:translateY(-101%)}
 @media (max-width:600px){.bento{grid-template-columns:1fr}.b2,.b3,.b4,.b6{grid-column:auto}.bar{grid-template-columns:92px 1fr 44px}}
 
 /* ---------- portraits, programmes ---------- */
+.news-card{display:flex;flex-direction:column;gap:12px}
+.news-card h3{margin:0;font-size:1.15rem;line-height:1.25}
+.news-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font:500 12px var(--mono);color:var(--muted)}
+.news-link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:620;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .portrait{display:flex;flex-direction:column;gap:14px}
 .portrait .ph{aspect-ratio:4/5;min-height:0}
 .portrait h3{margin:0}

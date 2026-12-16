@@ -56,6 +56,11 @@ title: Components · isat alumni
 <div class="gal-stage">{% set programmes = copy.programmes %}{% include "components/engineers.njk" %}</div>
 </section>
 
+<section class="gal-item" id="c-news"><h2 class="gal-label">Actualités, bandeau <code>components/news.njk</code></h2>
+<p class="gal-variant">Articles d'exemple · masqué sur l'accueil tant que copy.actualites est vide (F12)</p>
+<div class="gal-stage">{% set news = copy.actualitesExemple %}{% include "components/news.njk" %}</div>
+</section>
+
 <section class="gal-item" id="c-portraits"><h2 class="gal-label">Portraits <code>components/portraits.njk · components/team.njk</code></h2>
 <p class="gal-variant">Trois colonnes</p>
 <div class="gal-stage">{% set portraits = copy.portraits.slice(0, 3) %}{% set portraitCols = 3 %}{% include "components/portraits.njk" %}</div>

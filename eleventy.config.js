@@ -22,6 +22,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("secs", (ids) => ids.filter(Boolean));
   eleventyConfig.addFilter("secNum", (id, secs) => `${pad2(secs.indexOf(id) + 1)} / ${pad2(secs.length)}`);
   eleventyConfig.addFilter("onPage", (hub, secs) => hub.filter((h) => !h.href.startsWith("#") || secs.includes(h.href.slice(1))));
+  const mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  eleventyConfig.addFilter("frDate", (iso) => { const [y, m, d] = String(iso).split("-").map(Number); return `${d} ${mois[m - 1]} ${y}`; });
   return {
     dir: { input: "src", output: "_site" },
   };
