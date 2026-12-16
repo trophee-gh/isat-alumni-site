@@ -10,6 +10,7 @@ src/_data/*
 !src/_data/site.js
 !src/_data/nav.js
 !src/_data/copy.js
+!src/_data/land.js
 *.csv
 *.xlsx
 *.xls
