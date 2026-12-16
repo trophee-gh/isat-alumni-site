@@ -54,6 +54,7 @@
       var v = b.getAttribute("data-view"), m = document.getElementById(b.getAttribute("data-map"));
       if (!m) return;
       m.setAttribute("viewBox", views[v]);
+      m.classList.toggle("zoom", v !== "monde");
       b.parentNode.querySelectorAll("[data-view]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
       m.querySelectorAll(".mk").forEach(function (k) { k.classList.toggle("dim", v !== "monde" && k.getAttribute("data-zone") !== v); });
     });
