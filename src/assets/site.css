@@ -107,7 +107,7 @@ html.scroll-down .top:not(.is-static){transform:translateY(-101%)}
 .titleblock b{color:var(--ink);font-weight:600}
 .hero-card:has(.titleblock) .hub{margin-bottom:40px}
 .hold-cards{margin-top:28px;margin-bottom:72px}
-@media (max-width:760px){.titleblock{position:static;border:0;border-top:1px solid var(--line);margin:24px calc(-1*clamp(24px,5vw,64px)) calc(-1*clamp(24px,5vw,64px));padding:10px clamp(24px,5vw,64px)}.hero-card:has(.titleblock) .hub{margin-bottom:0}.hold-cards{margin-bottom:0}}
+@media (max-width:760px){.titleblock{position:static;border:0;border-top:1px solid var(--line);margin:24px calc(-1*clamp(24px,5vw,64px)) calc(-1*clamp(24px,5vw,64px));padding:10px clamp(24px,5vw,64px)}.hero-card:has(.titleblock) .hub{margin-bottom:0}.hold-cards{margin-bottom:0}.hold-cards .card{padding:20px}}
 
 /* ---------- sections, ornaments where the framing lines cross ---------- */
 .sec{padding:clamp(48px,8vw,104px) 0;border-top:1px solid var(--line);position:relative;
@@ -231,6 +231,13 @@ label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
 .copied{font:500 12px var(--mono);color:var(--accent);min-height:1em;margin:0}
 .copied.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .addr .btn.is-done{background:var(--ink);border-color:var(--ink)}
+.addr.compact{display:flex;flex-wrap:nowrap;gap:8px;width:fit-content;max-width:100%;padding:3px 3px 3px 18px;border-radius:999px}
+.addr.compact code{font-size:clamp(12px,calc((100cqi - 140px)/13.4),16px);white-space:nowrap;flex:none}
+.addr.compact .btn{min-height:44px;padding:0 16px;flex:none}
+.addr.compact .ico{display:none}
+.hold-cards .card{container-type:inline-size}
+/* Narrow card: the button shrinks to its icon; the label stays for screen readers. */
+@container (max-width:359px){.addr.compact{padding-left:14px}.addr.compact code{font-size:clamp(12px,calc((100cqi - 78px)/13.4),16px)}.addr.compact .btn{width:44px;padding:0;justify-content:center}.addr.compact .ico{display:block}.addr.compact .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .ticks li{display:grid;grid-template-columns:28px 1fr;gap:8px}
 .ticks li::before{content:"";width:18px;height:18px;margin-top:4px;border-radius:6px;background:var(--tint-2);box-shadow:inset 0 0 0 5px var(--surface),inset 0 0 0 9px var(--accent)}
