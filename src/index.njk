@@ -4,9 +4,10 @@ title: Accueil · isat alumni
 description: "L'association des ingénieurs de l'ISAT : chiffres, carte, ingénieurs, histoire."
 ---
 {#- Sections shown (F5): a hidden one is false; numbers and hub links follow. -#}
-{%- set secs = ["missions", "chiffres", "carte", "histoire", "faq", "rejoindre", site.show.profils and "ingenieurs"] | secs -%}
+{%- set news = site.show.actualites and copy.actualites.length -%}
+{%- set secs = ["missions", "chiffres", "carte", news and "actualites", "histoire", "faq", "rejoindre", site.show.profils and "ingenieurs"] | secs -%}
 {%- set heroBefore %}{% include "components/en-card.njk" %}{% endset -%}
-{%- set hub = [{href: "#missions", label: "Missions"}, {href: "#chiffres", label: "En chiffres"}, {href: "#carte", label: "Dans le monde"}, {href: "#histoire", label: "L'histoire"}, {href: "#rejoindre", label: "Rejoindre"}, {href: "#ingenieurs", label: "Les ingénieurs"}] -%}
+{%- set hub = [{href: "#missions", label: "Missions"}, {href: "#chiffres", label: "En chiffres"}, {href: "#carte", label: "Dans le monde"}, {href: "#actualites", label: "Actualités"}, {href: "#histoire", label: "L'histoire"}, {href: "#rejoindre", label: "Rejoindre"}, {href: "#ingenieurs", label: "Les ingénieurs"}] -%}
 {%- set hero = {
   eyebrow: "Association des ingénieurs de l'ISAT",
   title: "L'automobile s'apprend à Nevers. Le réseau, partout.",
@@ -26,7 +27,7 @@ description: "L'association des ingénieurs de l'ISAT : chiffres, carte, ingéni
 </div></section>
 
 <section class="sec" id="chiffres"><div class="wrap">
-{%- set sh = {n: "chiffres" | secNum(secs), eyebrow: "L'association en chiffres", title: "Un réseau qui pèse.", lead: "Des chiffres tirés du fichier de l'école, en agrégats seulement. Ceux sur les carrières viendront d'une enquête auprès des anciens."} %}
+{%- set sh = {n: "chiffres" | secNum(secs), eyebrow: "L'association en chiffres", title: "Le réseau, en quelques chiffres.", lead: "Des chiffres tirés du fichier de l'école, en agrégats seulement. Ceux sur les carrières viendront d'une enquête auprès des anciens."} %}
 {% include "components/section-head.njk" %}
 {%- set figures = copy.figuresHome %}
 {% include "components/figures.njk" %}
@@ -39,6 +40,16 @@ description: "L'association des ingénieurs de l'ISAT : chiffres, carte, ingéni
 {% include "components/map.njk" %}
 <p style="margin-top:18px"><a class="btn" href="/annuaire/">Ouvrir l'annuaire {% include "icons/arrow.njk" %}</a></p>
 </div></section>
+
+{#- Shown once site.show.actualites is on and copy.actualites has articles. -#}
+{%- if news %}
+<section class="sec" id="actualites"><div class="wrap">
+{%- set sh = {n: "actualites" | secNum(secs), eyebrow: "Actualités", title: "Les dernières nouvelles du réseau.", lead: "Les articles de la lettre d'information de l'association."} %}
+{% include "components/section-head.njk" %}
+{%- set news = copy.actualites %}
+{% include "components/news.njk" %}
+</div></section>
+{%- endif %}
 
 <section class="sec" id="histoire"><div class="wrap">
 {%- set sh = {n: "histoire" | secNum(secs), eyebrow: "Frise", title: "Trente ans d'école, un réseau qui grandit.", lead: "Les promos grossissent : 29 diplômés en 1996, 180 en 2022. Les photos d'archives viendront de l'école et des anciens."} %}

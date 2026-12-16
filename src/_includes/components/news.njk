@@ -1,0 +1,4 @@
+{#- The newsletter's articles as a scrolling strip. Vars: news [{date (ISO), tag, title, text, url}], newest first. -#}
+<div class="strip slide-s news">
+{%- for a in news %}<article class="card news-card"><div class="news-meta"><time datetime="{{ a.date }}">{{ a.date | frDate }}</time>{% if a.tag %}<span class="chip">{{ a.tag }}</span>{% endif %}</div><h3>{{ a.title }}</h3>{% if a.text %}<p class="muted m0">{{ a.text }}</p>{% endif %}{% if a.url %}<a class="news-link" href="{{ a.url }}" target="_blank" rel="noopener">Lire l'article {% include "icons/arrow.njk" %}<span class="sr"> : {{ a.title }}</span></a>{% endif %}</article>{% endfor %}
+</div>
