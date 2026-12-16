@@ -18,7 +18,7 @@
 <p class="lead">Le site du réseau des ingénieurs ISAT est en construction. N'hésitez pas à revenir plus tard !</p>
 <div class="grid-2 hold-cards">
 <div class="card stack"><div class="eyebrow"><b>●</b> Une question</div><p class="m0">Écrivez à l'association.</p>
-{%- set addr = {email: site.liens.contact | replace("mailto:", ""), id: "copy-contact"} %}
+{%- set addr = {email: site.liens.contact | replace("mailto:", ""), id: "copy-contact", compact: true} %}
 {% include "components/copy-address.njk" %}
 </div>
 <div class="card stack"><div class="eyebrow"><b>●</b> Suivre le réseau</div><p class="m0">Les nouvelles de l'association, au jour le jour.</p>
