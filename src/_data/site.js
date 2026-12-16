@@ -17,7 +17,7 @@ export default {
     linkedin: "https://www.linkedin.com/company/ingenieurs-isat/",
     helloasso: "TBD: page HelloAsso de l'association",
     brevo: "TBD: formulaire d'inscription Brevo",
-    emploi: "mailto:emploi@alumni-isat.fr",
-    contact: "mailto:contact@alumni-isat.fr",
+    emploi: "mailto:emploi@isat-alumni.fr",
+    contact: "mailto:contact@isat-alumni.fr",
   },
 };
